@@ -8,6 +8,6 @@
 # vc64                                                                                                                             
                                                                                                                                    
 ## Description                                                                                                                     
-*vc64* is a just-for-fun project made in Rust. It uses macroquad to make a cross-platform\* virtual console of sorts that you program in x86-64 assembly.                                                                                                             
+*vc64* is a just-for-fun project made in Rust. It uses macroquad to make a cross-platform virtual console of sorts that you program in x86-64 assembly.                                                                                                             
 
 #### [Writing NASM assembly](https://github.com/kyllingene/vc64/wiki/Writing-NASM-assembly)
