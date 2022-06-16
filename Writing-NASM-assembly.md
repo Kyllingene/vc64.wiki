@@ -1,6 +1,6 @@
 ## Introduction
 
-### If you have never programmed with NASM before, you should check out [their manual](https://www.nasm.us/xdoc/2.15.05/html/) first. If you have never programmed in x86 assembly, before, check out [some tutorials](https://google.com/search?q=x86+assembly).
+### If you have never programmed with NASM before, you should check out [their manual](https://www.nasm.us/xdoc/2.15.05/html/) first. If you have never programmed in x86 assembly before, check out [some tutorials](https://google.com/search?q=x86+assembly).
 
 `vc64` is a simple Rust framework that uses [macroquad](https://crates.io/crates/macroquad) to provide a simple API to use in x86. For convenience, all functions provided take exclusively `u64`'s, and return either a single `u64` or a `bool`.
 
